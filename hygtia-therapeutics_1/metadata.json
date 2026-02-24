@@ -1,0 +1,7 @@
+{
+  "name": "Hygtia Therapeutics",
+  "description": "A sophisticated biotech web application featuring innovative therapy pipelines, scientific research focus areas, and a modern medical-grade UI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
